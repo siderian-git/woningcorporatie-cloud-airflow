@@ -8,6 +8,59 @@ LAKEHOUSE_S3_SECRET_KEY = os.environ.get('LAKEHOUSE_S3_SECRET_KEY', None)
 LAKEHOUSE_HIVE_URI = os.environ.get('LAKEHOUSE_HIVE_URI', 'thrift://hive-metastore.hive.svc.cluster.local:9083')
 LAKEHOUSE_POSTGRESQL_CONNECTION_URL = os.environ.get('POSTGRESQL_CONNECTION_URL', None)
 
+# Empire / Dynamics 365
+EMPIRE_CLIENT_ID = os.environ.get("EMPIRE_CLIENT_ID")
+EMPIRE_CLIENT_SECRET = os.environ.get("EMPIRE_CLIENT_SECRET")
+EMPIRE_TENANT = os.environ.get("EMPIRE_TENANT")
+EMPIRE_USERNAME = os.environ.get("EMPIRE_USERNAME")
+EMPIRE_PASSWORD = os.environ.get("EMPIRE_PASSWORD")
+EMPIRE_AUTHORITY_URL = os.environ.get("EMPIRE_AUTHORITY_URL")
+EMPIRE_SCOPE = os.environ.get("EMPIRE_SCOPE")
+
+EMPIRE_COMPANY = os.environ.get(
+    "EMPIRE_COMPANY", "Omniawonen"
+)
+
+EMPIRE_ODATA_TENANT = os.environ.get(
+    "EMPIRE_ODATA_TENANT", "default"
+)
+
+EMPIRE_PAGE_SIZE = int(
+    os.environ.get("EMPIRE_PAGE_SIZE", "5000")
+)
+
+# Empire API endpoints
+
+EMPIRE_ENDPOINTS = {
+    "finance": {
+        "source": "zig",
+        "schema": "tablesFinance/v2.1",
+        "enabled": True,
+    },
+    "housing": {
+        "source": "zig",
+        "schema": "tablesHousing/v2.1",
+        "enabled": True,
+    },
+}
+
+# Default precision for variable-scale decimals
+EMPIRE_DECIMAL_PRECISION = 38
+EMPIRE_DECIMAL_SCALE = 18
+
+EMPIRE_ALLOWED_HOSTS = {
+    "api.dynamicsempire.nl",
+    "api.businesscentral.dynamics.com",
+}
+
+EMPIRE_WATERMARK_COLUMNS = (
+    "lastDateModified",
+    "lastModifiedDateTime",
+    "systemModifiedAt",
+)
+
+EMPIRE_WATERMARK_TEST_DATE = "2020-01-01"
+
 # # Local settings
 # if POSTGRESQL_CONNECTION_URL is None:
 #     server = "localhost"

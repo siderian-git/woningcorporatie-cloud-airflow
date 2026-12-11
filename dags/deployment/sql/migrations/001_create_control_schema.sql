@@ -1,0 +1,1 @@
+CREATE SCHEMA IF NOT EXISTS {{ catalog }}.{{ control_schema }};

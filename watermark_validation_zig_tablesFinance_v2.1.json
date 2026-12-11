@@ -1,0 +1,28 @@
+[
+  {
+    "source": "zig",
+    "schema": "tablesFinance/v2.1",
+    "table": "glEntries",
+    "selected_watermark": "lastModifiedDateTime",
+    "results": [
+      {
+        "column": "lastModifiedDateTime",
+        "type": "Edm.DateTimeOffset",
+        "status": "supported",
+        "filterable": true,
+        "filter": "lastModifiedDateTime ge 2020-01-01T00:00:00Z",
+        "rows_returned": 1,
+        "error": null
+      },
+      {
+        "column": "systemModifiedAt",
+        "type": "Edm.DateTimeOffset",
+        "status": "not_filterable",
+        "filterable": false,
+        "http_status": 400,
+        "filter": "systemModifiedAt ge 2020-01-01T00:00:00Z",
+        "error": "{\"error\":{\"code\":\"BadRequest_NotSupported\",\"message\":\"Field 'systemModifiedAt' is not filterable.  CorrelationId:  3aa89135-915b-4170-8d9a-5cec10eda318.\"}}"
+      }
+    ]
+  }
+]
