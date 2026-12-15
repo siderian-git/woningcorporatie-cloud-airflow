@@ -10,6 +10,13 @@ LAKEHOUSE_HIVE_URI = os.environ.get('LAKEHOUSE_HIVE_URI', 'thrift://hive-metasto
 LAKEHOUSE_POSTGRESQL_CONNECTION_URL = os.environ.get('POSTGRESQL_CONNECTION_URL', None)
 
 # Empire / Dynamics 365
+# ==========================================
+# EMPIRE COMPANY DISCOVERY
+# ==========================================
+
+EMPIRE_COMPANIES_SOURCE = "Zig"
+EMPIRE_COMPANIES_SCHEMA = "tablesFinance/v2.3"
+
 EMPIRE_CLIENT_ID = os.environ.get("EMPIRE_CLIENT_ID")
 EMPIRE_CLIENT_SECRET = os.environ.get("EMPIRE_CLIENT_SECRET")
 EMPIRE_TENANT = os.environ.get("EMPIRE_TENANT")

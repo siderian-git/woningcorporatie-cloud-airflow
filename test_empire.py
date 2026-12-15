@@ -50,6 +50,12 @@ def parse_args():
         help="Test which watermark columns support OData filtering"
     )
 
+    parser.add_argument(
+        "--list-companies",
+        action="store_true",
+        help="List available Empire companies"
+    )
+
     return parser.parse_args()
 
 
@@ -97,6 +103,12 @@ def main():
 
         print("Authentication successful")
         print(f"Duration: {time.perf_counter() - start:.2f}s")
+
+        if args.list_companies:
+
+            list_companies(engine)
+
+            return
 
         # ==============================================
         # TEST 2 - METADATA DISCOVERY
@@ -454,6 +466,54 @@ def test_entity_watermarks(
 
     return result
 
+def list_companies(engine):
+
+    companies = engine.get_companies()
+
+    print()
+    print("=" * 100)
+    print("AVAILABLE EMPIRE COMPANIES")
+    print("=" * 100)
+
+    for company in companies:
+
+        print()
+
+        print(
+            f"ID:             "
+            f"{company.get('id')}"
+        )
+
+        print(
+            f"Name:           "
+            f"{company.get('name')}"
+        )
+
+        print(
+            f"Display name:   "
+            f"{company.get('displayName')}"
+        )
+
+        print(
+            f"System version: "
+            f"{company.get('systemVersion')}"
+        )
+
+        print(
+            f"Created at:     "
+            f"{company.get('systemCreatedAt')}"
+        )
+
+        print(
+            f"Modified at:    "
+            f"{company.get('systemModifiedAt')}"
+        )
+
+    print()
+    print("=" * 100)
+    print(f"Total companies: {len(companies)}")
+    print("=" * 100)
+
 if __name__ == "__main__":
 
     try:
@@ -469,3 +529,4 @@ if __name__ == "__main__":
 
         print("\nTEST FAILED")
         raise
+

@@ -755,3 +755,35 @@ class EmpireIngestEngine:
         return {
             "value": records
         }
+
+    def get_companies(
+        self,
+        source: str = config.EMPIRE_COMPANIES_SOURCE,
+        schema: str = config.EMPIRE_COMPANIES_SCHEMA
+    ) -> list[dict]:
+
+        url = urljoin(
+            self.api_url,
+            f"api/{source}/{schema}/companies"
+        )
+
+        params = {
+            "tenant": self.tenant
+        }
+
+        companies = []
+
+        for page in self._stream_pages(
+            url=url,
+            params=params
+        ):
+
+            companies.extend(page)
+
+        companies.sort(
+            key=lambda company: (
+                company.get("name") or ""
+            )
+        )
+
+        return companies
