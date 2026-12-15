@@ -719,3 +719,39 @@ class EmpireIngestEngine:
             "selected_watermark": selected,
             "results": results
         }
+
+    def get_entity_definitions(
+        self,
+        source: str,
+        schema: str
+    ) -> dict:
+
+        url = urljoin(
+            self.api_url,
+            f"api/{source}/{schema}/entityDefinitions"
+        )
+
+        params = {
+            "tenant": self.tenant,
+            "company": self.company
+        }
+
+        records = []
+
+        for page in self._stream_pages(
+            url=url,
+            params=params
+        ):
+
+            records.extend(page)
+
+        records.sort(
+            key=lambda item: (
+                item.get("entitySetName") or "",
+                item.get("entityName") or ""
+            )
+        )
+
+        return {
+            "value": records
+        }

@@ -1,0 +1,4156 @@
+{
+  "entities": [
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "additional",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "agressionTypes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "announcementEvictions",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "appraisals",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "attributeGroups",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "attributeProperties",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "attributeValueEntries",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "attributes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "bagAddressableObjects",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "bagBerths",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "bagOGEResidences",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "bagPremiseAdrsObjCrossRefs",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "bagPremises",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "bagPublicAreas",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "bagResidences",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "bagSecondairyAddresses",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "bagStands",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "bids",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "cadastralCommunities",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "candidatesHousehold",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "candidatesPerson",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "cappingLimitPerTargetGroups",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "cappingLimitRentSurcharges",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "causeOfDeviations",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "causesOfEviction",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "cbsAreas",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "cbsDistricts",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "cbsNeighborhoodMappings",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "cbsNeighborhoods",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "changeTypes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "clusterRealtyObjectCrossTables",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "clusterTypes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "clusters",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "contactIndustryGroups",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "contractProlongationLogs",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "contracts",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "crData",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "districts",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "elements",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "energyLabels",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "energyLabelsNTA8800",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "energyPerfPropValuationsNTA8800",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "exploitationEndReasonCodes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "exploitationForms",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "exploitationReasonCodes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "extraPersRentalJustReasons",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "facilities",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "futureExploitationLabels",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "hdsAdvertisementProperties",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "hdsAdvertisements",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "housingVeraSpaceDetailTypes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "incomeExceededReasons",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "incomeLimitRentSurcharges",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "incompleteJustificationReasonCodes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "indexingCodes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "industryGroups",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastDateModified",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.Date"
+        },
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "juridicalContracts",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastDateModified"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "juridicalContractsOGE",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "linkedRentSumExceptions",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "livDossActionInvContacts",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "livRelatedDossierses",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "livabilityActions",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "livabilityDossierActionLines",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "livabilityDossierAgressionTypess",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "livabilityDossierCallers",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "livabilityDossierClosingReasons",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "livabilityDossierComplaintTypes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "livabilityDossierInitiators",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "livabilityDossierInvolvedContacts",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "livabilityDossierRelatedClusters",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "livabilityDossierRelatedUnits",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "livabilityDossierSpecifications",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "livabilityDossierStatuses",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "livabilityDossierTypes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "livabilityDossiers",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "maritalStatuses",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "marketLabels",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "meterReadings",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "municipalities",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "mutationDataBudgets",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "mutationDataContracts",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "mutationDataOrderLines",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "mutationDataRealtyObjects",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "netRentCappingLines",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "netRentCappings",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "newVeraSpaceTypes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "newsItems",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "ogeRentalMutationAttentionPoints",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "ogeVeraUnitGardenLocations",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "parameterStateAids",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "paymentMethods",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "processStatuses",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "prolHeaders",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "prolongationEntries",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "prolongationRuns",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "propValWOZDeviationReasons",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "propertyValuationAttributeEntries",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "propertyValuationAttributes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "propertyValuationDetailEntries",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "propertyValuationDetails",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "propertyValuationFacilities",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "propertyValuationHeaders",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "propertyValuationLines",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "propertyValuationMaximumRentPrices",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "propertyValuationPrintLines",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastDateModified",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.Date"
+        },
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "propertyValuationSharedAccommodations",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastDateModified"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "propertyValuationSpaces",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastDateModified",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.Date"
+        },
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "propertyValuations",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastDateModified"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "proposalElements",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "proposalModels",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "proposalTypes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "purchaseReasonCodes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "realtyObjectAdminOwnerChanges",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "realtyObjectAdministrativeOwners",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "realtyObjectContactPersons",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "realtyObjectEnergyPerformances",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "realtyObjectExploitations",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "realtyObjectFacilities",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "realtyObjectFunctions",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "realtyObjectPropertyValuationAttributes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "realtyObjectRentIncreases",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "realtyObjectRentSumExceptions",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "realtyObjectRentSums",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "realtyObjectSpaces",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "realtyObjectStatusHistories",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "realtyObjectVeraAccessibilityLabels",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "realtyObjects",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "reasonCodesNonAppropriateRented",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "reasonRecisions",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "reasonRentalMutations",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "recisionConditions",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "recordsOnIncome",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "redenafgelastontruimings",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentChangeTemplateLines",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentChangeTemplates",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentIncreaseAmountCappings",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentIncreaseElements",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentIncreaseImports",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentIncreasePercentages",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentIncreasePerformanceAgreements",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentIncreasePeriods",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentIncreasePolicyTypes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentPriceMutations",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentSumExceptions",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentSumPeriods",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentalContractTypes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentalJustificationErrorLogs",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentalJustificationInvolvedPersons",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentalJustifications",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentalLines",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentalMutAttentionPoints",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentalMutations",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentalProposalContracts",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "rentalProposals",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "repurchases",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "resignationRentalContracts",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "reviewBasises",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "salesContracts",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "salesDossiers",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "salesProposalLines",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "salesProposals",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "salesReceivablesSetups",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "salutationFormulas",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "stdRentalMutAttentionPoints",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "targetGroupStateAids",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "targetGroups",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "targetGroupsAppropriateness",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "targetRentPercentageMaxReasonableRents",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "technicalUnitTypes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "terminationCodePaymntSchms",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "textTemplates",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "types",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "unitTypeAnalysisGroups",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraAccessibilityLabels",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraAgreementDetailTypes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraDestinations",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraEnergyLabels",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraLivingForms",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraPriceComponentDetailTypes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraPriceComponentTypes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraPublicationContractForms",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraPublicationDetailModels",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraPublicationIntakeForms",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraPublicationModels",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraPublicationModules",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraQualityLevels",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraSetups",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraSpaceTypes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraTargetGroups",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraUnitClimateControls",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraUnitClimateControlsPerRealtyObject",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraUnitDetailTypes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraUnitEnergySupplies",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraUnitEnergySuppliesPerRealtyObject",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraUnitGardenLocations",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraUnitInsulations",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraUnitInsulationsPerRealtyObject",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraUnitInteriors",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraUnitLocations",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraUnitMonumentPerRealtyObjects",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraUnitOutdoorSpaces",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraUnitSanitations",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraUnitTypes",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraVats",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "veraWebServiceLogs",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "woonnetCandidates",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "wozData",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "wrbCandidateOGECrossReferences",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "wrbHouseHuntersHistory",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "wrbJustifications",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "wrbOGEs",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "wrbProperties",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "wrbPropertyEntries",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "wrbPropertyOptionBuffers",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "wrbUrgencyRequests",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "wrbUrgentyStatuses",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    },
+    {
+      "candidates": [
+        {
+          "column": "lastModifiedDateTime",
+          "filterable": true,
+          "status": "supported",
+          "type": "Edm.DateTimeOffset"
+        },
+        {
+          "column": "systemModifiedAt",
+          "filterable": false,
+          "status": "not_filterable",
+          "type": "Edm.DateTimeOffset"
+        }
+      ],
+      "entity_set_name": "wrvSystems",
+      "recommended_load_type": "incremental",
+      "selected_watermark": "lastModifiedDateTime"
+    }
+  ],
+  "metadata_checksum": "00a9495c405c029c81e45ea2d02758cf240a3dc240b74b0f0d635b6b82ba6430",
+  "publisher": "zig",
+  "reference_company": "Omniawonen",
+  "reference_tenant": "default",
+  "schema": "tablesHousing/v2.3",
+  "summary": {
+    "incremental": 217,
+    "snapshot": 0,
+    "total": 217,
+    "unresolved": 0
+  }
+}

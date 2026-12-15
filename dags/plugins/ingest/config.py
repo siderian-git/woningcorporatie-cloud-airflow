@@ -1,4 +1,5 @@
 import os
+from pathlib import Path
 
 EMPIRE_CONNECTION_URL = os.environ.get('EMPIRE_CONNECTION_URL', None)
 LAKEHOUSE_URL = os.environ.get('LAKEHOUSE_URL', 'https://core.fuga.cloud:8080')
@@ -34,12 +35,22 @@ EMPIRE_PAGE_SIZE = int(
 EMPIRE_ENDPOINTS = {
     "finance": {
         "source": "zig",
-        "schema": "tablesFinance/v2.1",
+        "schema": "tablesFinance/v2.3",
         "enabled": True,
     },
     "housing": {
         "source": "zig",
-        "schema": "tablesHousing/v2.1",
+        "schema": "tablesHousing/v2.3",
+        "enabled": True,
+    },
+    "general": {
+        "source": "zig",
+        "schema": "tablesGeneral/v2.3",
+        "enabled": True,
+    },
+    "realestate": {
+        "source": "zig",
+        "schema": "tablesRealEstate/v2.3",
         "enabled": True,
     },
 }
@@ -60,6 +71,28 @@ EMPIRE_WATERMARK_COLUMNS = (
 )
 
 EMPIRE_WATERMARK_TEST_DATE = "2020-01-01"
+
+# ==========================================
+# METADATA CONFIGURATION
+# ==========================================
+
+DAGS_DIR = Path(__file__).resolve().parents[2]
+
+METADATA_DIR = DAGS_DIR / "metadata"
+
+EMPIRE_METADATA_DIR = METADATA_DIR / "empire"
+
+def get_empire_metadata_dir(
+    source: str,
+    schema: str
+) -> Path:
+
+    return (
+        EMPIRE_METADATA_DIR
+        / source
+        / schema
+    )
+
 
 # # Local settings
 # if POSTGRESQL_CONNECTION_URL is None:
