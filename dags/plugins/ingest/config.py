@@ -100,6 +100,29 @@ def get_empire_metadata_dir(
         / schema
     )
 
+# ==========================================
+# EMPIRE OPERATIONAL CONFIGURATION
+# ==========================================
+
+EMPIRE_CONNECTION_ID = os.environ.get(
+    "EMPIRE_CONNECTION_ID",
+    "empire_production"
+)
+
+EMPIRE_DEFAULT_PAGE_SIZE = 5000
+
+EMPIRE_DEFAULT_BATCH_SIZE = 50000
+
+EMPIRE_DEFAULT_WATERMARK_OVERLAP_SECONDS = 300
+
+EMPIRE_DEFAULT_RECONCILIATION_ENABLED = True
+
+EMPIRE_DEFAULT_COMPANY_ENABLED = False
+
+EMPIRE_DEFAULT_ENDPOINT_ENABLED = False
+
+EMPIRE_DEFAULT_TABLE_ENABLED = False
+
 
 # # Local settings
 # if POSTGRESQL_CONNECTION_URL is None:
